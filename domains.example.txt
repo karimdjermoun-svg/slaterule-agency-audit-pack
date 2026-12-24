@@ -1,0 +1,3 @@
+# One public domain per line
+example.com
+slaterule.com
